@@ -1,0 +1,7 @@
+{
+  "store_open": true,
+  "max_books_per_user": 5,
+  "hide_expensive_books": false,
+  "expensive_price_threshold": 500,
+  "hide_out_of_stock": false
+}
